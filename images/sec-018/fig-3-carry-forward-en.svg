@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="880" height="540" fill="#0d1117"/>
+  <text x="40" y="48" fill="#e6edf3" font-size="22" font-weight="700">A crashed scanner must not mean "resolved"</text>
+  <text x="40" y="74" fill="#8b949e" font-size="14">On the day a scanner crashes, last run's findings must not disappear.</text>
+
+  <!-- wrong -->
+  <rect x="40" y="100" width="390" height="180" rx="10" fill="#161b22" stroke="#f85149"/>
+  <text x="60" y="132" fill="#f85149" font-size="15" font-weight="700">The naive way</text>
+  <text x="60" y="162" fill="#8b949e" font-size="13">A scanner crashes → 0 findings this run</text>
+  <text x="60" y="186" fill="#8b949e" font-size="13">→ last run's findings become "resolved"</text>
+  <text x="60" y="210" fill="#8b949e" font-size="13">→ nothing was actually fixed, yet</text>
+  <text x="60" y="234" fill="#f85149" font-size="13">they are reported as gone</text>
+
+  <!-- fix 1 -->
+  <rect x="450" y="100" width="390" height="180" rx="10" fill="#132a17" stroke="#2ea043"/>
+  <text x="470" y="132" fill="#3fb950" font-size="15" font-weight="700">carry-forward</text>
+  <text x="470" y="162" fill="#adbac7" font-size="13">Findings from a crashed or skipped scanner</text>
+  <text x="470" y="186" fill="#adbac7" font-size="13">are carried over, not resolved.</text>
+  <text x="470" y="216" fill="#8b949e" font-size="13">On a day the scanner did not run,</text>
+  <text x="470" y="240" fill="#8b949e" font-size="13">its last state is kept as is.</text>
+
+  <!-- further fix -->
+  <rect x="40" y="300" width="800" height="150" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="60" y="332" fill="#e6edf3" font-size="15" font-weight="700">A second fix: carried findings stay in the matching</text>
+  <text x="60" y="362" fill="#8b949e" font-size="13">At first, carried findings were left out of the matching. When the scanner came back the next day,</text>
+  <text x="60" y="386" fill="#f85149" font-size="13">its same findings had nothing to match against and showed up as false "new".</text>
+  <text x="60" y="416" fill="#3fb950" font-size="13">So carry-forward now only stops the "resolved". It does not take findings out of the matching.</text>
+  <text x="60" y="440" fill="#8b949e" font-size="12.5">= Carried findings stay in the baseline, so they match as continuing.</text>
+
+  <text x="40" y="490" fill="#8b949e" font-size="12.5">Which empty scans count as FAILED was also set up front: no .git or a broken one, no regular file in the</text>
+  <text x="40" y="510" fill="#8b949e" font-size="12.5">working tree, or an exit code that says "findings" with an empty report. Those runs are FAILED; the baseline is kept.</text>
+  <text x="40" y="530" fill="#6e7681" font-size="11.5">Source: the secpatrol repository and its real runs.</text>
+</svg>

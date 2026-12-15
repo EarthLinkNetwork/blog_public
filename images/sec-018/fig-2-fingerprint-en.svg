@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="880" height="520" fill="#0d1117"/>
+  <text x="40" y="48" fill="#e6edf3" font-size="22" font-weight="700">The matching key for the diff (fingerprint)</text>
+  <text x="40" y="74" fill="#8b949e" font-size="14">This one key decides whether a finding is the same as last time.</text>
+
+  <!-- formula -->
+  <rect x="40" y="100" width="800" height="70" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="60" y="144" fill="#adbac7" font-size="18" font-family="ui-monospace, Menlo, monospace">fingerprint = sha256( scanner + ruleId + path + stableId )</text>
+
+  <!-- not line number -->
+  <rect x="40" y="190" width="380" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="60" y="222" fill="#e6edf3" font-size="15" font-weight="700">No line numbers</text>
+  <text x="60" y="250" fill="#8b949e" font-size="13">If the key includes line numbers,</text>
+  <text x="60" y="272" fill="#8b949e" font-size="13">adding one line at the top of a file</text>
+  <text x="60" y="294" fill="#f85149" font-size="13">turns every finding below it into "new".</text>
+  <text x="60" y="320" fill="#8b949e" font-size="13">So the location stops at the path.</text>
+  <text x="60" y="344" fill="#d29922" font-size="11.5">* Except Semgrep without login: line and column</text>
+
+  <!-- gitleaks -->
+  <rect x="440" y="190" width="400" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="460" y="222" fill="#e6edf3" font-size="15" font-weight="700">gitleaks changed with the clone type</text>
+  <text x="460" y="250" fill="#8b949e" font-size="13">gitleaks' own Fingerprint includes</text>
+  <text x="460" y="272" fill="#8b949e" font-size="13">the commit and line, so between a full</text>
+  <text x="460" y="294" fill="#8b949e" font-size="13">clone and a shallow clone of the same repo,</text>
+  <text x="460" y="318" fill="#f85149" font-size="14" font-weight="700">the IDs did not match.</text>
+
+  <!-- fix -->
+  <rect x="40" y="380" width="800" height="110" rx="10" fill="#132a17" stroke="#2ea043"/>
+  <text x="60" y="412" fill="#3fb950" font-size="15" font-weight="700">The fix: use the secret value's sha256 as the ID</text>
+  <text x="60" y="440" fill="#adbac7" font-size="13">So findings match whatever the clone type, the gitleaks ID is now the sha256 of the leaked value itself.</text>
+  <text x="60" y="466" fill="#adbac7" font-size="13">The value itself never goes into the report. Only a mask does: its first 4 characters + 8 hex of its sha256.</text>
+
+  <text x="40" y="510" fill="#6e7681" font-size="12">Source: the secpatrol repository and its real runs.</text>
+</svg>

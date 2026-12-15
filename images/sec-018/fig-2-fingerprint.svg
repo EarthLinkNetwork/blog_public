@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+  <rect width="880" height="520" fill="#0d1117"/>
+  <text x="40" y="48" fill="#e6edf3" font-size="22" font-weight="700">前回と同じ指摘かを見分ける識別子（fingerprint）</text>
+  <text x="40" y="74" fill="#8b949e" font-size="14">「前回と同じ指摘か」は、この 1 つの値で見分ける。</text>
+
+  <!-- formula -->
+  <rect x="40" y="100" width="800" height="70" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="60" y="144" fill="#adbac7" font-size="18" font-family="ui-monospace, Menlo, monospace">fingerprint = sha256( scanner + ruleId + path + stableId )</text>
+
+  <!-- not line number -->
+  <rect x="40" y="190" width="380" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="60" y="222" fill="#e6edf3" font-size="15" font-weight="700">行番号は入れない</text>
+  <text x="60" y="250" fill="#8b949e" font-size="13">行番号を入れると、</text>
+  <text x="60" y="272" fill="#8b949e" font-size="13">ファイルの先頭に 1 行足しただけで</text>
+  <text x="60" y="294" fill="#f85149" font-size="13">下の指摘が全部「新しい」と扱われる。</text>
+  <text x="60" y="320" fill="#8b949e" font-size="13">だから位置はファイルのパスまでにする。</text>
+  <text x="60" y="344" fill="#d29922" font-size="11.5">※ Semgrep をログインせずに使う時だけは行と列で見分ける</text>
+
+  <!-- gitleaks -->
+  <rect x="440" y="190" width="400" height="170" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="460" y="222" fill="#e6edf3" font-size="15" font-weight="700">gitleaks は clone の仕方で変わった</text>
+  <text x="460" y="250" fill="#8b949e" font-size="13">gitleaks 自身の Fingerprint は</text>
+  <text x="460" y="272" fill="#8b949e" font-size="13">commit と行を含むため、full clone と</text>
+  <text x="460" y="294" fill="#8b949e" font-size="13">shallow clone で、同じリポジトリの</text>
+  <text x="460" y="318" fill="#f85149" font-size="14" font-weight="700">識別子が一致しなかった。</text>
+
+  <!-- fix -->
+  <rect x="40" y="380" width="800" height="110" rx="10" fill="#132a17" stroke="#2ea043"/>
+  <text x="60" y="412" fill="#3fb950" font-size="15" font-weight="700">直し方：漏れた値の sha256 を識別子にした</text>
+  <text x="60" y="440" fill="#adbac7" font-size="13">clone の仕方が変わっても一致するよう、gitleaks の識別子を「漏れた値そのものの sha256」にした。</text>
+  <text x="60" y="466" fill="#adbac7" font-size="13">値そのものは報告に書かない。報告に出るのは先頭 4 字と sha256 の先頭 8 字をつないだ文字列だけ。</text>
+
+  <text x="40" y="510" fill="#6e7681" font-size="12">出どころ: secpatrol のリポジトリと、そこでの実行の結果。</text>
+</svg>

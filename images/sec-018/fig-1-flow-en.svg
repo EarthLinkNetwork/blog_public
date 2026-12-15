@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="880" height="520" fill="#0d1117"/>
+  <text x="40" y="48" fill="#e6edf3" font-size="22" font-weight="700">A day of secpatrol</text>
+  <text x="40" y="74" fill="#8b949e" font-size="14">One config file, secscan.yaml. The default setup costs nothing.</text>
+
+  <!-- step 1: repos -->
+  <rect x="40" y="110" width="180" height="120" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="130" y="140" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">Many repos</text>
+  <text x="130" y="168" fill="#8b949e" font-size="12.5" text-anchor="middle">scanned together daily</text>
+  <text x="130" y="190" fill="#8b949e" font-size="12.5" text-anchor="middle">target code is</text>
+  <text x="130" y="208" fill="#8b949e" font-size="12.5" text-anchor="middle">never changed</text>
+
+  <!-- arrow -->
+  <path d="M225 170 L255 170" stroke="#484f58" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- step 2: scanners -->
+  <rect x="260" y="92" width="200" height="320" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="360" y="118" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">Bundle the scanners</text>
+  <text x="360" y="138" fill="#8b949e" font-size="11.5" text-anchor="middle">results in one shape</text>
+  <text x="278" y="162" fill="#3fb950" font-size="11" font-weight="700">On by default</text>
+  <g fill="#adbac7" font-size="12">
+    <text x="278" y="180">Semgrep (static analysis)</text>
+    <text x="278" y="198">gitleaks (leaked secrets)</text>
+    <text x="278" y="216">npm/pnpm/yarn audit, Trivy</text>
+    <text x="278" y="234">zizmor (GitHub Actions)</text>
+  </g>
+  <text x="278" y="258" fill="#8b949e" font-size="11" font-weight="700">Off by default</text>
+  <g fill="#6e7681" font-size="12">
+    <text x="278" y="276">Checkov, Trivy config (IaC)</text>
+    <text x="278" y="294">Prowler (AWS)</text>
+    <text x="278" y="312">ZAP, nuclei (DAST)</text>
+  </g>
+  <text x="278" y="352" fill="#d29922" font-size="11">audit finds 0 but Trivy finds some:</text>
+  <text x="278" y="368" fill="#d29922" font-size="11">raise a false-negative warning</text>
+  <text x="278" y="394" fill="#6e7681" font-size="11">AI re-check: built, off by default</text>
+
+  <path d="M465 252 L495 252" stroke="#484f58" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- step 3: diff -->
+  <rect x="500" y="110" width="180" height="300" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="590" y="138" fill="#e6edf3" font-size="15" font-weight="700" text-anchor="middle">Diff vs last run</text>
+  <text x="590" y="158" fill="#8b949e" font-size="11.5" text-anchor="middle">against the baseline</text>
+  <g font-size="13">
+    <rect x="518" y="178" width="144" height="42" rx="7" fill="#1f2d1f" stroke="#2ea043"/>
+    <text x="590" y="204" fill="#3fb950" text-anchor="middle" font-weight="700">new</text>
+    <rect x="518" y="230" width="144" height="42" rx="7" fill="#161b22" stroke="#30363d"/>
+    <text x="590" y="256" fill="#adbac7" text-anchor="middle">continuing</text>
+    <rect x="518" y="282" width="144" height="42" rx="7" fill="#161b22" stroke="#30363d"/>
+    <text x="590" y="308" fill="#adbac7" text-anchor="middle">resolved</text>
+    <rect x="518" y="334" width="144" height="42" rx="7" fill="#161b22" stroke="#30363d"/>
+    <text x="590" y="360" fill="#6e7681" text-anchor="middle">ignored</text>
+  </g>
+
+  <path d="M685 199 L715 199" stroke="#2ea043" stroke-width="2.5" marker-end="url(#g)"/>
+
+  <!-- step 4: notify -->
+  <rect x="720" y="150" width="130" height="110" rx="10" fill="#132a17" stroke="#2ea043"/>
+  <text x="785" y="190" fill="#3fb950" font-size="14" font-weight="700" text-anchor="middle">Only the</text>
+  <text x="785" y="212" fill="#3fb950" font-size="14" font-weight="700" text-anchor="middle">new ones</text>
+  <text x="785" y="238" fill="#8b949e" font-size="11.5" text-anchor="middle">GitHub issue</text>
+
+  <text x="720" y="300" fill="#6e7681" font-size="11">Slack, email and</text>
+  <text x="720" y="316" fill="#6e7681" font-size="11">DefectDojo: config keys</text>
+  <text x="720" y="332" fill="#6e7681" font-size="11">only, no sender yet</text>
+
+  <text x="40" y="470" fill="#8b949e" font-size="12.5">Only findings added since last time are reported, so the same findings are not shown again every day.</text>
+  <text x="40" y="492" fill="#8b949e" font-size="12.5">Source: the secpatrol repository and its real runs.</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#484f58"/></marker>
+    <marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#2ea043"/></marker>
+  </defs>
+</svg>
