@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">Work run on the local 30B model (one production week)</text>
+  <text x="60" y="100" font-size="20" fill="#555">Count per kind of work. Green is finished, gray is failed</text>
+  <g font-size="21" fill="#1a1a2e">
+    <text x="300" y="168" text-anchor="end">Question</text>
+    <text x="300" y="238" text-anchor="end">Spec draft</text>
+    <text x="300" y="308" text-anchor="end">Review</text>
+    <text x="300" y="378" text-anchor="end">Implementation</text>
+    <text x="300" y="448" text-anchor="end">Bug fix</text>
+    <text x="300" y="518" text-anchor="end">Other</text>
+  </g>
+  <g>
+    <rect x="320" y="146" width="104" height="32" fill="#4fa572"/>
+    <rect x="320" y="216" width="26" height="32" fill="#4fa572"/><rect x="346" y="216" width="26" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="286" width="26" height="32" fill="#4fa572"/><rect x="346" y="286" width="104" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="356" width="234" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="426" width="390" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="496" width="702" height="32" fill="#b8bcc6"/>
+  </g>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="436" y="170">done 4 / failed 0</text>
+    <text x="384" y="240">done 1 / failed 1</text>
+    <text x="462" y="310">done 1 / failed 4</text>
+    <text x="566" y="380">done 0 / failed 9</text>
+    <text x="722" y="450">done 0 / failed 15</text>
+    <text x="1034" y="520">0 / 27</text>
+  </g>
+  <text x="60" y="590" font-size="19" fill="#555">Review: work that needs git and GitHub, such as taking in or merging a PR</text>
+  <text x="60" y="622" font-size="19" fill="#555">Other: mostly responses to scheduled security alerts</text>
+  <text x="60" y="654" font-size="19" fill="#555">The local runner only produces a diff; it has no git or GitHub operations</text>
+</svg>

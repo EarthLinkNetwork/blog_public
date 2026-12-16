@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+  <rect width="1200" height="780" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">The order that decides where incoming work runs</text>
+  <text x="60" y="100" font-size="20" fill="#555">Checked top to bottom; the first row that matches decides</text>
+  <g font-size="22">
+    <rect x="60" y="140" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="178" font-weight="700" fill="#1a1a2e">1. Does it need human approval?</text>
+    <text x="90" y="210" font-size="18" fill="#555">Touches billing, auth, production data, and so on</text>
+    <rect x="60" y="244" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="282" font-weight="700" fill="#1a1a2e">2. Did a person or a scheduled job pick where it runs?</text>
+    <text x="90" y="314" font-size="18" fill="#555">Scheduled test writing that gets a spec first goes local here</text>
+    <rect x="60" y="348" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="386" font-weight="700" fill="#1a1a2e">3. Anything other than a question or test writing?</text>
+    <text x="90" y="418" font-size="18" fill="#555">Implementation, bug fixes, reviews, other, unknown kind</text>
+    <rect x="60" y="452" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="490" font-weight="700" fill="#1a1a2e">4. Test writing without a spec?</text>
+    <text x="90" y="522" font-size="18" fill="#555">Only the product test additions we are trialing start locally</text>
+    <rect x="60" y="556" width="700" height="88" rx="12" fill="#eaf6ee" stroke="#7cc49a"/>
+    <text x="90" y="594" font-weight="700" fill="#1a1a2e">5. Whatever is left</text>
+    <text x="90" y="626" font-size="18" fill="#555">Questions, and test writing with a spec</text>
+  </g>
+  <g stroke="#888" stroke-width="3" fill="none">
+    <line x1="760" y1="184" x2="880" y2="184"/>
+    <line x1="760" y1="288" x2="880" y2="288"/>
+    <line x1="760" y1="392" x2="880" y2="392"/>
+    <line x1="760" y1="496" x2="880" y2="496"/>
+    <line x1="760" y1="600" x2="880" y2="600"/>
+  </g>
+  <g font-size="22" font-weight="700">
+    <rect x="880" y="148" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="192" text-anchor="middle" fill="#23408e">Cloud AI</text>
+    <rect x="880" y="252" width="260" height="72" rx="12" fill="#fff6e5" stroke="#e0b25f"/>
+    <text x="1010" y="296" text-anchor="middle" fill="#7a5410">Where they said</text>
+    <rect x="880" y="356" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="400" text-anchor="middle" fill="#23408e">Cloud AI</text>
+    <rect x="880" y="460" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="504" text-anchor="middle" fill="#23408e">Cloud AI</text>
+    <rect x="880" y="564" width="260" height="72" rx="12" fill="#dff3e6" stroke="#4fa572"/>
+    <text x="1010" y="608" text-anchor="middle" fill="#1d6b3c">Local DGX Spark</text>
+  </g>
+  <text x="60" y="716" font-size="19" fill="#555">Work of an unknown kind goes to the cloud, not the local box (fall to the safer side)</text>
+</svg>

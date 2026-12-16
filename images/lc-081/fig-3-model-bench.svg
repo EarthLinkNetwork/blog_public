@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">作業用のモデルを選んだ比べ方（同じ 17 件・DGX Spark）</text>
+  <text x="60" y="100" font-size="20" fill="#555">左: コード生成と不具合の修正 11 件の合格数　右: 1 件あたりの時間の中央値</text>
+  <g font-size="21" fill="#1a1a2e">
+    <text x="300" y="186" text-anchor="end">qwen3-coder 30B</text>
+    <text x="300" y="276" text-anchor="end">qwen2.5 72B</text>
+    <text x="300" y="366" text-anchor="end">deepseek-r1 70B</text>
+  </g>
+  <rect x="320" y="160" width="330" height="36" fill="#4fa572"/>
+  <rect x="320" y="250" width="270" height="36" fill="#7d9be0"/>
+  <rect x="320" y="340" width="270" height="36" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="660" y="186">11 / 11</text>
+    <text x="600" y="276">9 / 11</text>
+    <text x="600" y="366">9 / 11</text>
+  </g>
+  <line x1="760" y1="130" x2="760" y2="400" stroke="#dddddd" stroke-width="2"/>
+  <rect x="780" y="160" width="9" height="36" fill="#4fa572"/>
+  <rect x="780" y="250" width="37" height="36" fill="#7d9be0"/>
+  <rect x="780" y="340" width="300" height="36" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="800" y="186">5.7 秒</text>
+    <text x="828" y="276">23.0 秒</text>
+    <text x="960" y="410">186.6 秒</text>
+  </g>
+  <text x="60" y="470" font-size="20" fill="#1a1a2e">テストを書く 3 件は、30B と 72B がどちらも 3 / 3</text>
+  <text x="60" y="510" font-size="20" fill="#1a1a2e">30B は MoE（一度に動くのは重みの一部だけ）なので、72B より速い</text>
+  <text x="60" y="580" font-size="19" fill="#555">この結果で、作業用のモデルを 72B から 30B に替えた</text>
+</svg>

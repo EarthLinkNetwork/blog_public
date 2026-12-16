@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="1200" height="780" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">届いた仕事の実行先を決める順番</text>
+  <text x="60" y="100" font-size="20" fill="#555">上から順に見て、最初に当たった行で実行先が決まる</text>
+  <g font-size="22">
+    <rect x="60" y="140" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="178" font-weight="700" fill="#1a1a2e">1. 人の承認が要る仕事か</text>
+    <text x="90" y="210" font-size="18" fill="#555">課金・認証・本番のデータなどに触れる</text>
+    <rect x="60" y="244" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="282" font-weight="700" fill="#1a1a2e">2. 人か定期の仕組みが実行先を指定したか</text>
+    <text x="90" y="314" font-size="18" fill="#555">仕様を作ってから渡す定期のテスト作成は、ここで手元へ</text>
+    <rect x="60" y="348" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="386" font-weight="700" fill="#1a1a2e">3. 種類が「質問」「テストの作成」以外か</text>
+    <text x="90" y="418" font-size="18" fill="#555">実装・不具合の修正・レビュー・その他・種類が不明</text>
+    <rect x="60" y="452" width="700" height="88" rx="12" fill="#f3f4f8" stroke="#c9ccd8"/>
+    <text x="90" y="490" font-weight="700" fill="#1a1a2e">4. 仕様の無いテストの作成か</text>
+    <text x="90" y="522" font-size="18" fill="#555">試している製品の定期のテスト追加だけは、手元で始める</text>
+    <rect x="60" y="556" width="700" height="88" rx="12" fill="#eaf6ee" stroke="#7cc49a"/>
+    <text x="90" y="594" font-weight="700" fill="#1a1a2e">5. 残った仕事</text>
+    <text x="90" y="626" font-size="18" fill="#555">質問と、仕様が決まっているテストの作成</text>
+  </g>
+  <g stroke="#888" stroke-width="3" fill="none">
+    <line x1="760" y1="184" x2="880" y2="184"/>
+    <line x1="760" y1="288" x2="880" y2="288"/>
+    <line x1="760" y1="392" x2="880" y2="392"/>
+    <line x1="760" y1="496" x2="880" y2="496"/>
+    <line x1="760" y1="600" x2="880" y2="600"/>
+  </g>
+  <g font-size="22" font-weight="700">
+    <rect x="880" y="148" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="192" text-anchor="middle" fill="#23408e">クラウドの AI</text>
+    <rect x="880" y="252" width="260" height="72" rx="12" fill="#fff6e5" stroke="#e0b25f"/>
+    <text x="1010" y="296" text-anchor="middle" fill="#7a5410">指定された先</text>
+    <rect x="880" y="356" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="400" text-anchor="middle" fill="#23408e">クラウドの AI</text>
+    <rect x="880" y="460" width="260" height="72" rx="12" fill="#e8eefc" stroke="#7d9be0"/>
+    <text x="1010" y="504" text-anchor="middle" fill="#23408e">クラウドの AI</text>
+    <rect x="880" y="564" width="260" height="72" rx="12" fill="#dff3e6" stroke="#4fa572"/>
+    <text x="1010" y="608" text-anchor="middle" fill="#1d6b3c">手元の DGX Spark</text>
+  </g>
+  <text x="60" y="716" font-size="19" fill="#555">種類が分からない仕事は、手元ではなくクラウドに回す（失敗しにくい側に倒す）</text>
+</svg>

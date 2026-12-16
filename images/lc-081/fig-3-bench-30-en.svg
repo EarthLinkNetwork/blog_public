@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">Re-running the comparison on 30 tasks (DGX Spark, one run per model)</text>
+  <text x="60" y="100" font-size="20" fill="#555">Left: tasks passed out of 30. Right: average time per task (time of the call that writes the diff)</text>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="380" y="178" text-anchor="end">qwen3-coder 30B (in use since July)</text>
+    <text x="380" y="263" text-anchor="end">qwen4 (thinking off)</text>
+    <text x="380" y="348" text-anchor="end">qwen4 (thinking left on)</text>
+    <text x="380" y="433" text-anchor="end">qwen3.8 27B (thinking off)</text>
+  </g>
+  <rect x="400" y="154" width="242" height="34" fill="#7d9be0"/>
+  <rect x="400" y="239" width="275" height="34" fill="#4fa572"/>
+  <rect x="400" y="324" width="275" height="34" fill="#7d9be0"/>
+  <rect x="400" y="409" width="275" height="34" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="652" y="178">22 / 30</text>
+    <text x="685" y="263" font-weight="700">25 / 30</text>
+    <text x="685" y="348">25 / 30</text>
+    <text x="685" y="433">25 / 30</text>
+  </g>
+  <line x1="790" y1="130" x2="790" y2="460" stroke="#dddddd" stroke-width="2"/>
+  <rect x="810" y="154" width="68" height="34" fill="#7d9be0"/>
+  <rect x="810" y="239" width="114" height="34" fill="#4fa572"/>
+  <rect x="810" y="324" width="300" height="34" fill="#7d9be0"/>
+  <rect x="810" y="409" width="276" height="34" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="888" y="178">7.2 s</text>
+    <text x="934" y="263" font-weight="700">12.0 s</text>
+    <text x="1040" y="384">31.6 s</text>
+    <text x="1096" y="433">29.1 s</text>
+  </g>
+  <text x="60" y="520" font-size="20" fill="#1a1a2e">The 30 tasks: 14 implementation, 9 bug fixes, 7 test writing (a different set from July's 17)</text>
+  <text x="60" y="558" font-size="20" fill="#1a1a2e">One run per model, so a gap of 1 or 2 tasks is within run-to-run variation</text>
+  <text x="60" y="610" font-size="19" fill="#555">Among the models that passed 25, qwen4 with thinking off was the fastest, so we switched to it</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">手元の 30B モデルで動かした仕事の成否（本番の 1 週間）</text>
+  <text x="60" y="100" font-size="20" fill="#555">仕事の種類ごとの件数。緑が完了、灰色が失敗</text>
+  <g font-size="21" fill="#1a1a2e">
+    <text x="300" y="168" text-anchor="end">質問</text>
+    <text x="300" y="238" text-anchor="end">仕様の下書き</text>
+    <text x="300" y="308" text-anchor="end">レビュー</text>
+    <text x="300" y="378" text-anchor="end">実装</text>
+    <text x="300" y="448" text-anchor="end">不具合の修正</text>
+    <text x="300" y="518" text-anchor="end">その他</text>
+  </g>
+  <g>
+    <rect x="320" y="146" width="104" height="32" fill="#4fa572"/>
+    <rect x="320" y="216" width="26" height="32" fill="#4fa572"/><rect x="346" y="216" width="26" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="286" width="26" height="32" fill="#4fa572"/><rect x="346" y="286" width="104" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="356" width="234" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="426" width="390" height="32" fill="#b8bcc6"/>
+    <rect x="320" y="496" width="702" height="32" fill="#b8bcc6"/>
+  </g>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="436" y="170">完了 4 / 失敗 0</text>
+    <text x="384" y="240">完了 1 / 失敗 1</text>
+    <text x="462" y="310">完了 1 / 失敗 4</text>
+    <text x="566" y="380">完了 0 / 失敗 9</text>
+    <text x="722" y="450">完了 0 / 失敗 15</text>
+    <text x="1034" y="520">0 / 27</text>
+  </g>
+  <text x="60" y="590" font-size="19" fill="#555">レビュー: PR の取り込みや merge など、git と GitHub の操作が要る仕事</text>
+  <text x="60" y="622" font-size="19" fill="#555">その他: 大半が、定期のセキュリティ警告への対応</text>
+  <text x="60" y="654" font-size="19" fill="#555">手元で仕事を動かす仕組みは差分を作るだけで、git と GitHub の操作は持たない</text>
+</svg>

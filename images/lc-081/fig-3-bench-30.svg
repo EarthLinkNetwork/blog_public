@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="'Noto Sans JP','Hiragino Sans',sans-serif">
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="60" y="64" font-size="30" font-weight="700" fill="#1a1a2e">30 件の課題で比べ直した結果（DGX Spark・各モデル 1 回）</text>
+  <text x="60" y="100" font-size="20" fill="#555">左: 30 件のうち合格した数　右: 1 件あたりの平均の時間（差分を作る呼び出しの時間）</text>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="380" y="178" text-anchor="end">qwen3-coder 30B（7 月からの作業モデル）</text>
+    <text x="380" y="263" text-anchor="end">qwen4（思考を止めた）</text>
+    <text x="380" y="348" text-anchor="end">qwen4（思考は既定のまま）</text>
+    <text x="380" y="433" text-anchor="end">qwen3.8 27B（思考を止めた）</text>
+  </g>
+  <rect x="400" y="154" width="242" height="34" fill="#7d9be0"/>
+  <rect x="400" y="239" width="275" height="34" fill="#4fa572"/>
+  <rect x="400" y="324" width="275" height="34" fill="#7d9be0"/>
+  <rect x="400" y="409" width="275" height="34" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="652" y="178">22 / 30</text>
+    <text x="685" y="263" font-weight="700">25 / 30</text>
+    <text x="685" y="348">25 / 30</text>
+    <text x="685" y="433">25 / 30</text>
+  </g>
+  <line x1="790" y1="130" x2="790" y2="460" stroke="#dddddd" stroke-width="2"/>
+  <rect x="810" y="154" width="68" height="34" fill="#7d9be0"/>
+  <rect x="810" y="239" width="114" height="34" fill="#4fa572"/>
+  <rect x="810" y="324" width="300" height="34" fill="#7d9be0"/>
+  <rect x="810" y="409" width="276" height="34" fill="#7d9be0"/>
+  <g font-size="20" fill="#1a1a2e">
+    <text x="888" y="178">7.2 秒</text>
+    <text x="934" y="263" font-weight="700">12.0 秒</text>
+    <text x="1040" y="384">31.6 秒</text>
+    <text x="1096" y="433">29.1 秒</text>
+  </g>
+  <text x="60" y="520" font-size="20" fill="#1a1a2e">30 件の内訳は、実装 14 件・不具合の修正 9 件・テストの作成 7 件（7 月の 17 件とは別の 30 件）</text>
+  <text x="60" y="558" font-size="20" fill="#1a1a2e">各モデル 1 回ずつ流したので、1〜2 件の差は流すたびに変わりうる範囲</text>
+  <text x="60" y="610" font-size="19" fill="#555">合格が同じ 25 件の中で一番短い、思考を止めた qwen4 に替えた</text>
+</svg>
